@@ -10,6 +10,7 @@ Wiki 内の全ページをカテゴリ別に一覧化したカタログです。
 ## Sources（一次ソース要約）
 - [競技シーンの哲学（社内文書：月の書 v4.4）](sources/philosophy-of-competitive-scene.md) — 勝利と同意、ルールとエトス、競技シーンの本質を体系化した配信技研の長編論考 (2026-01-23)
 - [ストリーマーはどこから来て、何であり、どこへ行くのか](sources/streamer-where-from.md) — ストリーマーの形式的・意味的定義、Authenticity、三位一体理論、配信技研の課題解決型アプローチ (67p)
+- [YouTubeチャンネル（@ayuha167）直近50本 文字起こしアーカイブ](sources/youtube-ayuha167-recent50.md) — 大会運営・Esports産業の3系譜・ガイドライン解説・VTuber/配信データ分析など全50本の自動字幕アーカイブ (2026-12-07)
 
 ## Concepts（概念・テーマ）
 - [スポーツ哲学・内在主義・エトス・オーセンティシティ](concepts/sports-philosophy-and-ethos.md) — 内的善/外的善、エトス、Authenticity を軸にした競技・実践の哲学的基盤 (sources: 10)

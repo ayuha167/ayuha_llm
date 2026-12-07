@@ -15,3 +15,12 @@
 - Source: `raw/documents/競技シーンの哲学.pdf`, `raw/documents/ストリーマーはどこから来て.pdf`（＋テキスト抽出 `.txt`）
 - Updated: `AGENTS.md`, `raw/AGENTS.md`, `wiki/sources/philosophy-of-competitive-scene.md`, `wiki/sources/streamer-where-from.md`, `wiki/persona/worldview.md`, `wiki/index.md`
 - Summary: 2冊のPDFを一次ソースとして保存・テキスト抽出し、要約ページ作成と worldview 更新を実施。あわせて `AGENTS.md` に専門・人文・哲学用語の周辺コンテキスト検索ルールを追記。
+
+## [2026-12-07] ingest | YouTubeチャンネル（@ayuha167）直近50本の自動字幕取り込み
+- Source: `raw/youtube/`（全50本・日本語自動字幕・合計約38.7万字）
+- Updated: `raw/AGENTS.md`, `wiki/sources/youtube-ayuha167-recent50.md`, `wiki/index.md`
+- Summary: `@ayuha167` の直近50本の動画から YouTube 自動字幕を取得・保存し、テーマ別カタログおよび要約ページを Wiki に統合。
+
+## [2026-12-07] update | 太陽の書・月の書とYouTube具体例の位置づけを明確化
+- Updated: `wiki/sources/streamer-where-from.md`, `wiki/sources/youtube-ayuha167-recent50.md`, `wiki/persona/worldview.md`
+- Summary: 『ストリーマーはどこから来て』を「太陽の書」、『競技シーンの哲学』を「月の書」と位置づけ、YouTube動画群をその理論および延長線上で実世界の問題を議論した具体例として構造化。
