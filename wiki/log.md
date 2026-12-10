@@ -24,3 +24,29 @@
 ## [2026-12-07] update | 太陽の書・月の書とYouTube具体例の位置づけを明確化
 - Updated: `wiki/sources/streamer-where-from.md`, `wiki/sources/youtube-ayuha167-recent50.md`, `wiki/persona/worldview.md`
 - Summary: 『ストリーマーはどこから来て』を「太陽の書」、『競技シーンの哲学』を「月の書」と位置づけ、YouTube動画群をその理論および延長線上で実世界の問題を議論した具体例として構造化。
+
+## [2026-12-09] ingest | アーカイブ自動編集くん 開発・活用チャット履歴
+- Source: `raw/youtube/archive_auto_editor_chat.txt`
+- Created: `wiki/sources/archive-auto-editor-chat.md`, `wiki/entities/archive-auto-editor.md`
+- Updated: `wiki/index.md`
+- Summary: ライブ配信アーカイブから YouTube 動画を制作するための自作ツール「アーカイブ自動編集くん」の全302ターン開発・運用ログを保存し、開発史とユーザーの動画編集ワークフローを Wiki に統合。
+
+## [2026-12-10] ingest | 既読書籍リスト（17冊）および太陽の書・月の書・ブログ引用文献の網羅的整理
+- Source: `raw/thoughts/reading-list-2026-12-10.md`, `raw/blog-archive/`, `raw/documents/`
+- Updated: `wiki/entities/reading-list-and-references.md`, `wiki/persona/worldview.md`, `wiki/index.md`
+- Summary: 太陽の書・月の書・過去ブログ53本から引用書籍・論文を全抽出し、ユーザー共有の17冊と統合して分野別の参考文献カタログ（各書籍の核心概念付き）を構築。
+
+## [2026-12-10] ingest | 参照作品・ウェブ資料（鋼の錬金術師・ファイトクラブ・頭文字D・Philosophy of Sport・輪るピングドラム）
+- Source: `raw/thoughts/references-and-works-2026-12-10.md`
+- Updated: `wiki/entities/reading-list-and-references.md`, `wiki/concepts/narrative-and-media-analysis.md`
+- Summary: マンガ・映画・アニメの参照作品4点と SEP「Philosophy of Sport」をカタログおよび作品考察コンセプトへ統合。
+
+## [2026-12-10] ingest | 参照作品追加：ゲーム『ポケットモンスター ブラック・ホワイト』
+- Source: `raw/thoughts/references-pokemon-bw-2026-12-10.md`
+- Updated: `wiki/entities/reading-list-and-references.md`, `wiki/concepts/narrative-and-media-analysis.md`
+- Summary: 経験に関する作品として『ポケモンブラック・ホワイト』（『鋼の錬金術師』と通底）を参照作品カタログおよび作品考察コンセプトへ追加。
+
+## [2026-12-11] ingest | 5作品と哲学的視点の対応（ユーザー見解の統合）
+- Source: `raw/thoughts/works-and-philosophy-2026-12-11.md`
+- Updated: `wiki/syntheses/works-and-philosophical-lenses.md`, `wiki/index.md`
+- Summary: ハガレン（プラグマティズム・現象学・一は全）、ポケモンBW（イギリス経験論・タブララサ・10番どうろ）、ピングドラム（無敵の人・社会否定と徳倫理学の矛盾）、ファイトクラブ、頭文字Dの対応マップを確定・保存。
