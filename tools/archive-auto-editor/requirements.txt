@@ -1,0 +1,4 @@
+tkinterdnd2
+soundfile
+faster-whisper
+pyannote.audio

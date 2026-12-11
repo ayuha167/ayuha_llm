@@ -50,3 +50,8 @@
 - Source: `raw/thoughts/works-and-philosophy-2026-12-11.md`
 - Updated: `wiki/syntheses/works-and-philosophical-lenses.md`, `wiki/index.md`
 - Summary: ハガレン（プラグマティズム・現象学・一は全）、ポケモンBW（イギリス経験論・タブララサ・10番どうろ）、ピングドラム（無敵の人・社会否定と徳倫理学の矛盾）、ファイトクラブ、頭文字Dの対応マップを確定・保存。
+
+## [2026-12-11] update | アーカイブ自動編集くんの実ソースコード一式保存と引き継ぎ資料（HANDOVER.md）更新
+- Added: `tools/archive-auto-editor/`（再現用ソース・設定・テンプレート一式 約248KB）, `HANDOVER.md`
+- Updated: `wiki/entities/archive-auto-editor.md`
+- Summary: Windows 実機から持ち込んだ再現用ソースコード一式をリポジトリへ格納し、実コード（`config/settings.json`、`requirements.txt`、`app/` 構成）準拠で Wiki の認識および引き継ぎ資料 `HANDOVER.md` を最新化。

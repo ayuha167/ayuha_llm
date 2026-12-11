@@ -1,0 +1,35 @@
+アーカイブ自動編集くん Version 1.1
+
+追加した機能
+
+1. 前回成果物の自動削除
+処理開始時に以下を削除します。
+- cache/analysis.wav
+- output/speakers.csv
+- output/transcript.csv
+- output/aligned_transcript.csv
+- output/my_transcript.csv
+- output/my_clips.csv
+- output/my_clips.edl
+resultsフォルダ内の過去成果物は削除しません。
+
+2. 動画・音声長の安全確認
+extract_audio.pyの直後に動画とanalysis.wavの長さを比較します。
+差がsettings.jsonのaudio_duration_tolerance_secondsを超えると処理を停止します。
+
+3. 完了サマリー
+GUIとresults内のsummary.txtに、動画長、採用区間、削除時間、文字起こし数、本人発話数、クリップ数、使用話者を表示・保存します。
+
+4. フィラーだけの短い発話を除外
+「えー」「あのー」「うーん」など、発話全体がフィラーだけで、指定秒数以下の場合に除外します。
+内容を伴う発話は残します。
+
+settings.json追加項目
+- remove_filler_only_segments: true / false
+- filler_words: 除外対象の語句一覧
+- filler_max_duration_seconds: フィラー除外を適用する最長秒数
+- audio_duration_tolerance_seconds: 動画と音声の長さの許容差
+
+導入方法
+任意のフォルダへ展開して使用できます。起動は archive_auto_editor.bat を使用してください。
+既存の.venv、input、cache、resultsはそのままで構いません。

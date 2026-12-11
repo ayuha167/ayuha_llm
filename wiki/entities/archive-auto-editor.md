@@ -3,15 +3,23 @@ type: entity
 title: "アーカイブ自動編集くん（動画編集ワークフロー）"
 category: "tool"
 created: 2026-12-09
-updated: 2026-12-09
-sources_count: 1
+updated: 2026-12-11
+sources_count: 2
 tags: [youtube, video-editing, davinci-resolve, automation, workflow]
 ---
 
 # アーカイブ自動編集くん（動画編集ワークフロー）
 
 ## 概要
-ユーザーが自身のライブ配信アーカイブから YouTube 向けの解説・切り抜き動画を量産するために、ChatGPT と共同開発した Windows 向けローカル自動化アプリ（`C:\archive_auto_editor_v1.1`）および、それを中核とした DaVinci Resolve 編集ワークフロー。
+ユーザーが自身のライブ配信アーカイブから YouTube 向けの解説・切り抜き動画を量産するために、ChatGPT と共同開発した Windows 向けローカル自動化アプリ（Windows 実機パス：`C:\archive_auto_editor_v1.1`、本リポジトリ保存先：[`tools/archive-auto-editor/`](../../tools/archive-auto-editor/)）および、それを中核とした DaVinci Resolve 編集ワークフロー。
+
+## リポジトリ内の再現用ソースコード一式（約 248 KB）
+- **配置先**: [`tools/archive-auto-editor/`](../../tools/archive-auto-editor/)（`.venv`・動画・キャッシュ・過去結果を除外した再現用の最小構成）
+- **主要ファイル**:
+  - 起動・環境構築: `archive_auto_editor.bat`, `setup_environment.bat`, `requirements.txt`（`tkinterdnd2`, `soundfile`, `faster-whisper`, `pyannote.audio`）, `archive_auto_editor.spec`, `README_archive_auto_editor.txt`
+  - 設定: `config/settings.json`（対象話者 `SPEAKER_00`、60fps、単語単位アライメント・救済パラメータ、フィラー14語自動除外等）
+  - テンプレート: `assets/Ayuha_Lower3rd_Template.drb`
+  - アプリ本体（`app/`）: `archive_auto_editor.py`（GUI）, `main.py`, `extract_audio.py`, `diarize.py`, `transcribe.py`, `align_words.py`, `create_edl.py`, `generate_information.py`, `generate_davinci_assets.py`, `speaker_summary.py`, `gpu_check.py` 等
 
 ## ユーザーが動画編集でやっていること（制作スタイル・こだわり）
 
