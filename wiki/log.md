@@ -55,3 +55,13 @@
 - Added: `tools/archive-auto-editor/`（再現用ソース・設定・テンプレート一式 約248KB）, `HANDOVER.md`
 - Updated: `wiki/entities/archive-auto-editor.md`
 - Summary: Windows 実機から持ち込んだ再現用ソースコード一式をリポジトリへ格納し、実コード（`config/settings.json`、`requirements.txt`、`app/` 構成）準拠で Wiki の認識および引き継ぎ資料 `HANDOVER.md` を最新化。
+
+## [2026-12-11] ingest | YouTubeチャンネル（@ayuha167）51〜100本目の自動字幕取り込み
+- Source: `raw/youtube/`（新規48本・約36.0万字、重複1本スキップ、字幕不可1本: `yLZi9k6tG3Q`）
+- Updated: `wiki/sources/youtube-ayuha167-51-100.md`, `wiki/index.md`
+- Summary: 51〜100本目の自動字幕を一次ソースとして保存し、テーマ別カタログおよび要約ページを Wiki に統合（YouTube累計98本・約74.7万字）。
+
+## [2026-12-14] ingest | YouTubeチャンネル（@ayuha167）101〜134本目の自動字幕取り込み
+- Source: `raw/youtube/`（新規34本・約19.7万字。135〜170本目は YouTube レート制限により次回取得）
+- Updated: `wiki/sources/youtube-ayuha167-101-134.md`, `wiki/index.md`
+- Summary: 101〜134本目の自動字幕を一次ソースとして保存し、テーマ別カタログを Wiki に統合（YouTube累計132本・約94.4万字）。
