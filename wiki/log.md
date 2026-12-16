@@ -65,3 +65,8 @@
 - Source: `raw/youtube/`（新規34本・約19.7万字。135〜170本目は YouTube レート制限により次回取得）
 - Updated: `wiki/sources/youtube-ayuha167-101-134.md`, `wiki/index.md`
 - Summary: 101〜134本目の自動字幕を一次ソースとして保存し、テーマ別カタログを Wiki に統合（YouTube累計132本・約94.4万字）。
+
+## [2026-12-16] ingest | Desktop/Giken/ライブラリ（哲学ログ・大会運営入門・社会構成主義ノート・所蔵論文カタログ）
+- Source: `raw/philosophy-log/`（8本）, `raw/documents/ゲーム大会運営入門/`（10本）, `raw/clips/あなたへの社会構成主義_読書・分析ノート.md`, および `Desktop/Giken/ライブラリ` の論文PDF群（書誌のみ）
+- Updated: `raw/AGENTS.md`, `wiki/sources/philosophy-log-summary.md`, `wiki/sources/tournament-management-guide.md`, `wiki/entities/library-papers-catalog.md`, `wiki/index.md`
+- Summary: 自作の哲学ログ・大会運営入門原稿・読書ノートを一次ソースとして取り込み、他者著作の論文PDF群は公開リポジトリ上の著作権に配慮して書誌・テーマ別カタログとして Wiki へ統合。

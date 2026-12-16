@@ -14,6 +14,8 @@ Wiki 内の全ページをカテゴリ別に一覧化したカタログです。
 - [YouTubeチャンネル（@ayuha167）51〜100本目 文字起こしアーカイブ](sources/youtube-ayuha167-51-100.md) — 勝利の定義・大会予算/無給スタッフ・ウメブラ改革・Esportsチーム経営・昔のネット史など新規48本の自動字幕アーカイブ (2026-12-11)
 - [YouTubeチャンネル（@ayuha167）101〜134本目 文字起こしアーカイブ](sources/youtube-ayuha167-101-134.md) — 自治・スポンサー・JeSU経緯・Twitch vs YouTube・Mildomサ終・G4親シリーズなど34本の自動字幕アーカイブ (2026-12-14)
 - [アーカイブ自動編集くん — 開発・活用チャット履歴](sources/archive-auto-editor-chat.md) — ライブ配信アーカイブの自動カット・文字起こし・DaVinci Resolve素材生成ツールの開発から実運用までの全302ターン記録 (2026-12-09)
+- [哲学探究ログ（PhilosophyLog）＆社会構成主義ノート](sources/philosophy-log-summary.md) — ガダマー・ハイデガー・テイラー・マッキンタイア・現象学・陰陽五行・競技シーン研究展望など全9ファイル (2026-12-16)
+- [大学生のためのゲーム大会運営入門（原稿全章）](sources/tournament-management-guide.md) — 思想・組織・心理学・進行・会場機材・配信・法律まで網羅した大会運営ハンドブック原稿全10ファイル (2026-12-16)
 
 ## Concepts（概念・テーマ）
 - [スポーツ哲学・内在主義・エトス・オーセンティシティ](concepts/sports-philosophy-and-ethos.md) — 内的善/外的善、エトス、Authenticity を軸にした競技・実践の哲学的基盤 (sources: 10)
@@ -24,6 +26,7 @@ Wiki 内の全ページをカテゴリ別に一覧化したカタログです。
 ## Entities（人物・書籍・ツール・プロジェクト）
 - [アーカイブ自動編集くん（動画編集ワークフロー）](entities/archive-auto-editor.md) — DaVinci Resolve 向けの自作自動編集ツールと、冒頭タイトル・Lower 3rd要点字幕・Ending.mov を軸とした動画制作スタイル (2026-12-09)
 - [既読書籍・参考文献カタログ](entities/reading-list-and-references.md) — 太陽の書・月の書・過去ブログの引用文献および既読リスト（法哲学・政治哲学・倫理学・美学・コミュニティ心理学・メディア論等）の網羅的整理 (sources: 56)
+- [手元論文ライブラリ・カタログ（Giken/ライブラリ PDF群）](entities/library-papers-catalog.md) — スポーツ哲学・Twitch/ライブ配信研究・ゲーム史・コミュニティ心理学の所蔵論文約35本のテーマ別書誌カタログ (2026-12-16)
 
 ## Syntheses（横断的考察・仮説）
 - [参照5作品と哲学的視点の対応](syntheses/works-and-philosophical-lenses.md) — ハガレン・ポケモンBW・ピングドラム・ファイトクラブ・頭文字Dと、経験論・タブララサ・徳倫理学・法哲学・コミュニティ心理学等の対応マップ (2026-12-11)
