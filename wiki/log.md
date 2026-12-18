@@ -70,3 +70,13 @@
 - Source: `raw/philosophy-log/`（8本）, `raw/documents/ゲーム大会運営入門/`（10本）, `raw/clips/あなたへの社会構成主義_読書・分析ノート.md`, および `Desktop/Giken/ライブラリ` の論文PDF群（書誌のみ）
 - Updated: `raw/AGENTS.md`, `wiki/sources/philosophy-log-summary.md`, `wiki/sources/tournament-management-guide.md`, `wiki/entities/library-papers-catalog.md`, `wiki/index.md`
 - Summary: 自作の哲学ログ・大会運営入門原稿・読書ノートを一次ソースとして取り込み、他者著作の論文PDF群は公開リポジトリ上の著作権に配慮して書誌・テーマ別カタログとして Wiki へ統合。
+
+## [2026-12-18] ingest | アユハDiscord の年末年始 ARK: Survival Ascended 恒例企画
+- Source: `raw/thoughts/ayuha-discord-ark-2026-12-18.md`
+- Created: `wiki/entities/ayuha-discord.md`
+- Updated: `wiki/index.md`
+- Summary: アユハDiscord で毎年年末年始に新マップのサーバーを立て、ボス撃破まで『ARK: Survival Ascended』をプレイしていることを一次ソースおよびエンティティページとして記録。
+
+## [2026-12-19] fix | 『ビデオゲームの美学』著者訂正およびローカル最新分の同期
+- Updated: `wiki/entities/reading-list-and-references.md`, `wiki/persona/worldview.md`
+- Summary: 『ビデオゲームの美学』の著者を松永伸司に訂正。あわせてローカルの最新追加分（`ayuha-discord` 等）を GitHub へ反映。

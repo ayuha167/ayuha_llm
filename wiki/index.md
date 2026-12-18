@@ -27,6 +27,7 @@ Wiki 内の全ページをカテゴリ別に一覧化したカタログです。
 - [アーカイブ自動編集くん（動画編集ワークフロー）](entities/archive-auto-editor.md) — DaVinci Resolve 向けの自作自動編集ツールと、冒頭タイトル・Lower 3rd要点字幕・Ending.mov を軸とした動画制作スタイル (2026-12-09)
 - [既読書籍・参考文献カタログ](entities/reading-list-and-references.md) — 太陽の書・月の書・過去ブログの引用文献および既読リスト（法哲学・政治哲学・倫理学・美学・コミュニティ心理学・メディア論等）の網羅的整理 (sources: 56)
 - [手元論文ライブラリ・カタログ（Giken/ライブラリ PDF群）](entities/library-papers-catalog.md) — スポーツ哲学・Twitch/ライブ配信研究・ゲーム史・コミュニティ心理学の所蔵論文約35本のテーマ別書誌カタログ (2026-12-16)
+- [アユハDiscord](entities/ayuha-discord.md) — 毎年年末年始に新マップでサーバーを立て、ボス撃破まで『ARK: Survival Ascended』をプレイする恒例企画を持つコミュニティ (2026-12-18)
 
 ## Syntheses（横断的考察・仮説）
 - [参照5作品と哲学的視点の対応](syntheses/works-and-philosophical-lenses.md) — ハガレン・ポケモンBW・ピングドラム・ファイトクラブ・頭文字Dと、経験論・タブララサ・徳倫理学・法哲学・コミュニティ心理学等の対応マップ (2026-12-11)
