@@ -13,6 +13,7 @@ Wiki 内の全ページをカテゴリ別に一覧化したカタログです。
 - [YouTubeチャンネル（@ayuha167）直近50本 文字起こしアーカイブ](sources/youtube-ayuha167-recent50.md) — 大会運営・Esports産業の3系譜・ガイドライン解説・VTuber/配信データ分析など全50本の自動字幕アーカイブ (2026-12-07)
 - [YouTubeチャンネル（@ayuha167）51〜100本目 文字起こしアーカイブ](sources/youtube-ayuha167-51-100.md) — 勝利の定義・大会予算/無給スタッフ・ウメブラ改革・Esportsチーム経営・昔のネット史など新規48本の自動字幕アーカイブ (2026-12-11)
 - [YouTubeチャンネル（@ayuha167）101〜134本目 文字起こしアーカイブ](sources/youtube-ayuha167-101-134.md) — 自治・スポンサー・JeSU経緯・Twitch vs YouTube・Mildomサ終・G4親シリーズなど34本の自動字幕アーカイブ (2026-12-14)
+- [YouTubeチャンネル（@ayuha167）136〜174本目 文字起こしアーカイブ](sources/youtube-ayuha167-135-174.md) — GAMER学 RADIO（スマサー・ポケモンランクマ・esports三種のイベント等）、Summit維持問題、シード付けと裁判制度、ゲーマーコミュニティ論完全版など39本 (2026-12-19)
 - [アーカイブ自動編集くん — 開発・活用チャット履歴](sources/archive-auto-editor-chat.md) — ライブ配信アーカイブの自動カット・文字起こし・DaVinci Resolve素材生成ツールの開発から実運用までの全302ターン記録 (2026-12-09)
 - [哲学探究ログ（PhilosophyLog）＆社会構成主義ノート](sources/philosophy-log-summary.md) — ガダマー・ハイデガー・テイラー・マッキンタイア・現象学・陰陽五行・競技シーン研究展望など全9ファイル (2026-12-16)
 - [大学生のためのゲーム大会運営入門（原稿全章）](sources/tournament-management-guide.md) — 思想・組織・心理学・進行・会場機材・配信・法律まで網羅した大会運営ハンドブック原稿全10ファイル (2026-12-16)

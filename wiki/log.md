@@ -80,3 +80,8 @@
 ## [2026-12-19] fix | 『ビデオゲームの美学』著者訂正およびローカル最新分の同期
 - Updated: `wiki/entities/reading-list-and-references.md`, `wiki/persona/worldview.md`
 - Summary: 『ビデオゲームの美学』の著者を松永伸司に訂正。あわせてローカルの最新追加分（`ayuha-discord` 等）を GitHub へ反映。
+
+## [2026-12-19] ingest | YouTubeチャンネル（@ayuha167）136〜174本目の自動字幕取り込み（累計171本完了）
+- Source: `raw/youtube/`（新規39本追加、累計171本。175本目 `NmOR9djEVuA` のみ字幕取得不可）
+- Updated: `wiki/sources/youtube-ayuha167-135-174.md`, `wiki/index.md`
+- Summary: GAMER学 RADIO シリーズを含む残り39本を取り込み、テーマ別カタログを Wiki へ統合。
